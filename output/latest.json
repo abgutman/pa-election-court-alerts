@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T07:04:44.558362-05:00",
+  "generated_at": "2026-11-28T14:59:06.738845-05:00",
   "items": [],
   "scheduled": true,
-  "since": "2026-11-25T07:04:01.212526-05:00",
+  "since": "2026-11-25T14:57:46.725608-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
       "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
-      "fetched": 303,
-      "inspected": 303,
+      "fetched": 56,
+      "inspected": 56,
       "source": "Official CM/ECF RSS",
       "status": "ok"
     },
@@ -112,7 +112,7 @@
       "court": "Delaware County Court of Common Pleas",
       "detail": "Civil cases opened since 2026-11-25.",
       "fetched": 20,
-      "inspected": 20,
+      "inspected": 0,
       "source": "C-Track Public Access",
       "status": "ok"
     },
