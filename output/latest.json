@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T12:38:52.237514-05:00",
+  "generated_at": "2026-11-29T18:21:37.081491-05:00",
   "items": [],
   "scheduled": true,
-  "since": "2026-11-26T12:37:52.505856-05:00",
+  "since": "2026-11-26T18:20:49.840248-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
       "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
-      "fetched": 9,
-      "inspected": 9,
+      "fetched": 10,
+      "inspected": 10,
       "source": "Official CM/ECF RSS",
       "status": "ok"
     },
