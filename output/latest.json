@@ -1,16 +1,33 @@
 {
-  "generated_at": "2026-11-30T11:05:18.905275-05:00",
-  "items": [],
+  "generated_at": "2026-12-01T01:52:50.638910-05:00",
+  "items": [
+    {
+      "case_number": "1829 CD 2026",
+      "court": "Pennsylvania Commonwealth Court",
+      "description": "The official Commonwealth Court docket sheet changed. Open the docket for the newest filing or order.",
+      "filed_at": "2026-12-01",
+      "fingerprint": "a083cf7fa7a80bf39ffe6d5fdd5a65dd8768a3093380f827d93abe50f3c4deeb",
+      "matched_terms": [
+        "tracked election-related Commonwealth Court docket"
+      ],
+      "precision": "date",
+      "priority": "high",
+      "source": "Commonwealth Court tracked docket",
+      "source_id": "commonwealth-docket:1829 CD 2026:e332237da86005d190bd9c73ecf8e3c9d5ce3aa5ae6664df0c38264012e5e60f",
+      "title": "Mahase, S. v. BPOA",
+      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1829 CD 2026&dnh=qVUGc6xeFUzpiPmlHct8jA%3D%3D"
+    }
+  ],
   "scheduled": true,
-  "since": "2026-11-27T11:03:38.941354-05:00",
+  "since": "2026-11-28T01:51:00.434312-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
-      "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
-      "fetched": 133,
-      "inspected": 133,
+      "detail": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "fetched": 0,
+      "inspected": 0,
       "source": "Official CM/ECF RSS",
-      "status": "ok"
+      "status": "error"
     },
     {
       "court": "U.S. District Court for the Middle District of Pennsylvania",
@@ -23,32 +40,32 @@
     {
       "court": "EDPA, MDPA, and Third Circuit",
       "detail": "18 targeted search queries completed.",
-      "fetched": 1,
+      "fetched": 8,
       "inspected": 18,
       "source": "CourtListener RECAP search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Supreme Court",
-      "detail": "New appellate dockets searched from 2026-11-27; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 3,
-      "inspected": 3,
+      "detail": "New appellate dockets searched from 2026-11-28; 0 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 14,
+      "inspected": 14,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Superior Court",
-      "detail": "New appellate dockets searched from 2026-11-27; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 13,
-      "inspected": 13,
+      "detail": "New appellate dockets searched from 2026-11-28; 0 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 34,
+      "inspected": 34,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "New appellate dockets searched from 2026-11-27; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 0,
-      "inspected": 0,
+      "detail": "New appellate dockets searched from 2026-11-28; 2 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 2,
+      "inspected": 2,
       "source": "UJS appellate case search",
       "status": "ok"
     },
@@ -63,8 +80,8 @@
     {
       "court": "Pennsylvania Superior Court",
       "detail": "Official published-opinion feed; 0 new Commonwealth opinion PDF(s) text-checked.",
-      "fetched": 58,
-      "inspected": 58,
+      "fetched": 54,
+      "inspected": 54,
       "source": "Pennsylvania Courts opinion RSS",
       "status": "ok"
     },
@@ -94,9 +111,9 @@
     },
     {
       "court": "Bucks County Court of Common Pleas",
-      "detail": "Civil cases opened from 11/27/2026 through 11/30/2026.",
-      "fetched": 4,
-      "inspected": 4,
+      "detail": "Civil cases opened from 11/28/2026 through 12/01/2026.",
+      "fetched": 100,
+      "inspected": 98,
       "source": "PSI Web Viewer",
       "status": "ok"
     },
@@ -110,15 +127,15 @@
     },
     {
       "court": "Delaware County Court of Common Pleas",
-      "detail": "Civil cases opened since 2026-11-27.",
-      "fetched": 15,
-      "inspected": 15,
+      "detail": "Civil cases opened since 2026-11-28.",
+      "fetched": 20,
+      "inspected": 11,
       "source": "C-Track Public Access",
       "status": "ok"
     },
     {
       "court": "Monroe County Court of Common Pleas",
-      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-11-27&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-11-30&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
+      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-11-28&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-01&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
       "fetched": 0,
       "inspected": 0,
       "source": "C-Track Public Access",
