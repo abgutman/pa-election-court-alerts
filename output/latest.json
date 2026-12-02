@@ -1,33 +1,85 @@
 {
-  "generated_at": "2026-12-01T01:52:50.638910-05:00",
+  "generated_at": "2026-12-01T23:20:27.737650-05:00",
   "items": [
     {
-      "case_number": "1829 CD 2026",
+      "case_number": "912 C.D. 2025",
       "court": "Pennsylvania Commonwealth Court",
-      "description": "The official Commonwealth Court docket sheet changed. Open the docket for the newest filing or order.",
-      "filed_at": "2026-12-01",
-      "fingerprint": "a083cf7fa7a80bf39ffe6d5fdd5a65dd8768a3093380f827d93abe50f3c4deeb",
+      "description": "Published opinion",
+      "filed_at": "2026-12-01T00:00:00-05:00",
+      "fingerprint": "78be536e937cf8eba3f2966bae3775620b3f1ea446c134796c0fa57373ef07f5",
       "matched_terms": [
-        "tracked election-related Commonwealth Court docket"
+        "Fitzpatrick"
+      ],
+      "precision": "time",
+      "priority": "high",
+      "source": "Pennsylvania Courts opinion RSS",
+      "source_id": "opinion:https://www.pacourts.us/assets/opinions/Commonwealth/out/912CD25_12-1-2026.pdf",
+      "title": "L. Boykin v. Southeastern Pa. Transportation Authority - 912 C.D. 2025",
+      "url": "https://www.pacourts.us/assets/opinions/Commonwealth/out/912CD25_12-1-2026.pdf"
+    },
+    {
+      "case_number": "2:26-cv-05544",
+      "court": "U.S. District Court for the Eastern District of Pennsylvania",
+      "description": "[Notice of Hearing on Motion] ( 18 )",
+      "filed_at": "2026-12-01T10:27:05-05:00",
+      "fingerprint": "1ff97c313f9d85de24253a209177b29a99d158eb2794a93dc07a1c3ae7c3cdcb",
+      "matched_terms": [
+        "Harvie",
+        "America PAC",
+        "Defending America PAC"
+      ],
+      "precision": "time",
+      "priority": "standard",
+      "source": "EDPA official CM/ECF RSS",
+      "source_id": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659151&54",
+      "title": "2:26-cv-05544 HARVIE v. DEFENDING AMERICA PAC, INC. et al",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659151"
+    },
+    {
+      "case_number": "2:26-cv-05544",
+      "court": "U.S. District Court for the Eastern District of Pennsylvania",
+      "description": "[Notice of Hearing on Motion] ( 17 )",
+      "filed_at": "2026-12-01T09:59:15-05:00",
+      "fingerprint": "aacee2ce22948a59afbfb7043a1c9f853581b18a45fbb425f94b4f25d55d21df",
+      "matched_terms": [
+        "Harvie",
+        "America PAC",
+        "Defending America PAC"
+      ],
+      "precision": "time",
+      "priority": "standard",
+      "source": "EDPA official CM/ECF RSS",
+      "source_id": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659151&50",
+      "title": "2:26-cv-05544 HARVIE v. DEFENDING AMERICA PAC, INC. et al",
+      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659151"
+    },
+    {
+      "case_number": "26-3936",
+      "court": "U.S. Court of Appeals for the Third Circuit",
+      "description": "ORDER (Clerk) It is noted that Appellant chose to waive his right to counsel and proceed pro se in the District Court. Appellant is hereby advised that unlike proceedings in District Court, there is no right to proceed pro se on appeal. See Martinez v. Court of Appeal of California, 528 U.S. 152 (2000). This Court in its discretion may permit an appellant to proceed pro se if an appellant knowingly and voluntarily waives the right to counsel. The Supreme Court has instructed that in order for a waiver to be knowing and voluntary, a litigant must be \u201cmade aware of the dangers and disadvantages of self representation\u201d. Faretta v. California, 422 U.S. 806 (1975).Accordingly, Appellant may elect to either waive counsel and proceed pro se on appeal or accept representation by Teri Lodge, Esq. Appellant must make his election known to the Clerk by filing the waiver of counsel form or by filing a written statement accepting representation by Teri Lodge, Esq. within 14 days of the date of this order. Teri Lodge, Esq. has been appointed as counsel for Appellant until such time as Appellant informs the Clerk of his choice. In the event Appellant fails to respond to this Order, it will be presumed that Appellant has chosen to be represented by Teri Lodge, Esq. It is noted that Appellant seeks review of several pretrial orders. The orders on appeal may not be final or otherwise appealable at this time. See Flanagan v. United States, 465 U.S. 259, 263 (1984). If Appellant elects to waive counsel and proceed pro se, Appellant must file and serve a written response addressing this Court\u2019s authority over the appeal, with a certificate of service attached, within fourteen (14) days of the filing of the waiver form. If Appellant elects to accept representation by Teri Lodge, Esq., or if Appellant fails to respond to this Order, then Teri Lodge, Esq. must file and serve a written response addressing this Court\u2019s authority over the appeal within fourteen (14) days of either the filing of Appellant\u2019s written statement accepting representation or the expiration of Appellant\u2019s response time, whichever occurs first. Appellee\u2019s response addressing this Court\u2019s authority over this appeal must be filed within fourteen (14) days of the date of this order. (SB) [Entered: 12/01/2026 11:42 AM]",
+      "filed_at": "2026-12-01",
+      "fingerprint": "8bf1e7bd3a2b1134d00a5701c74d0adc61a711384405280750e46e4cc2aaee62",
+      "matched_terms": [
+        "election"
       ],
       "precision": "date",
-      "priority": "high",
-      "source": "Commonwealth Court tracked docket",
-      "source_id": "commonwealth-docket:1829 CD 2026:e332237da86005d190bd9c73ecf8e3c9d5ce3aa5ae6664df0c38264012e5e60f",
-      "title": "Mahase, S. v. BPOA",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1829 CD 2026&dnh=qVUGc6xeFUzpiPmlHct8jA%3D%3D"
+      "priority": "standard",
+      "source": "CourtListener RECAP search",
+      "source_id": "cl-document:503411883",
+      "title": "United States v. Kareem McNeil",
+      "url": "https://www.courtlistener.com/docket/75278872/4/united-states-v-kareem-mcneil/"
     }
   ],
   "scheduled": true,
-  "since": "2026-11-28T01:51:00.434312-05:00",
+  "since": "2026-11-28T23:15:50.746764-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
-      "detail": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "fetched": 0,
-      "inspected": 0,
+      "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
+      "fetched": 1655,
+      "inspected": 1655,
       "source": "Official CM/ECF RSS",
-      "status": "error"
+      "status": "ok"
     },
     {
       "court": "U.S. District Court for the Middle District of Pennsylvania",
@@ -40,7 +92,7 @@
     {
       "court": "EDPA, MDPA, and Third Circuit",
       "detail": "18 targeted search queries completed.",
-      "fetched": 8,
+      "fetched": 13,
       "inspected": 18,
       "source": "CourtListener RECAP search",
       "status": "ok"
@@ -48,32 +100,32 @@
     {
       "court": "Pennsylvania Supreme Court",
       "detail": "New appellate dockets searched from 2026-11-28; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 14,
-      "inspected": 14,
+      "fetched": 0,
+      "inspected": 0,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Superior Court",
       "detail": "New appellate dockets searched from 2026-11-28; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 34,
-      "inspected": 34,
+      "fetched": 0,
+      "inspected": 0,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "New appellate dockets searched from 2026-11-28; 2 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 2,
-      "inspected": 2,
+      "detail": "New appellate dockets searched from 2026-11-28; 0 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 0,
+      "inspected": 0,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Supreme Court",
       "detail": "Official published-opinion feed; 0 new Commonwealth opinion PDF(s) text-checked.",
-      "fetched": 51,
-      "inspected": 51,
+      "fetched": 50,
+      "inspected": 50,
       "source": "Pennsylvania Courts opinion RSS",
       "status": "ok"
     },
@@ -87,7 +139,7 @@
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "Official published-opinion feed; 0 new Commonwealth opinion PDF(s) text-checked.",
+      "detail": "Official published-opinion feed; 13 new Commonwealth opinion PDF(s) text-checked.",
       "fetched": 50,
       "inspected": 50,
       "source": "Pennsylvania Courts opinion RSS",
@@ -103,17 +155,17 @@
     },
     {
       "court": "Philadelphia Court of Common Pleas",
-      "detail": "Periodic public-data mirror; newest filing date in source is 2026-11-25.",
-      "fetched": 1747,
-      "inspected": 0,
+      "detail": "Periodic public-data mirror; newest filing date in source is 2026-12-01.",
+      "fetched": 1754,
+      "inspected": 1,
       "source": "Philadelphia FJD complaints mirror",
       "status": "ok"
     },
     {
       "court": "Bucks County Court of Common Pleas",
       "detail": "Civil cases opened from 11/28/2026 through 12/01/2026.",
-      "fetched": 100,
-      "inspected": 98,
+      "fetched": 174,
+      "inspected": 74,
       "source": "PSI Web Viewer",
       "status": "ok"
     },
@@ -129,13 +181,13 @@
       "court": "Delaware County Court of Common Pleas",
       "detail": "Civil cases opened since 2026-11-28.",
       "fetched": 20,
-      "inspected": 11,
+      "inspected": 6,
       "source": "C-Track Public Access",
       "status": "ok"
     },
     {
       "court": "Monroe County Court of Common Pleas",
-      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-11-28&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-01&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
+      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-11-28&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-02&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
       "fetched": 0,
       "inspected": 0,
       "source": "C-Track Public Access",
