@@ -1,31 +1,14 @@
 {
-  "generated_at": "2026-12-04T00:14:04.068439-05:00",
-  "items": [
-    {
-      "case_number": "2:26-cv-09156",
-      "court": "U.S. District Court for the Eastern District of Pennsylvania",
-      "description": "NOTICE OF REMOVAL by STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY (Filing fee $ 411 receipt number APAEDC-19882731), filed by STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY. (Attachments: # 1 Exhibit A- Complaint, # 2 Exhibit B - Policy, # 3 Exhibit C - Election of Lower Uninsured Motorist Coverage Form)(Carney, Jack) Modified on 12/3/2026 (fb). (Entered: 12/03/2026)",
-      "filed_at": "2026-12-03",
-      "fingerprint": "98470a049c40f42a6f987ecfc89d38679bd0f45b34845d9a2def7f3cb3fb3ddc",
-      "matched_terms": [
-        "election"
-      ],
-      "precision": "date",
-      "priority": "standard",
-      "source": "CourtListener RECAP search",
-      "source_id": "cl-document:503665170",
-      "title": "FALCHETTA v. STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
-      "url": "https://www.courtlistener.com/docket/75306711/1/falchetta-v-state-farm-mutual-automobile-insurance-company/"
-    }
-  ],
+  "generated_at": "2026-12-04T09:04:32.231150-05:00",
+  "items": [],
   "scheduled": true,
-  "since": "2026-12-01T00:10:30.847140-05:00",
+  "since": "2026-12-01T09:02:05.498467-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
       "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
-      "fetched": 1284,
-      "inspected": 1284,
+      "fetched": 1280,
+      "inspected": 1280,
       "source": "Official CM/ECF RSS",
       "status": "ok"
     },
@@ -56,14 +39,14 @@
     {
       "court": "Pennsylvania Superior Court",
       "detail": "New appellate dockets searched from 2026-12-01; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 87,
-      "inspected": 87,
+      "fetched": 88,
+      "inspected": 88,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "New appellate dockets searched from 2026-12-01; 5 new Commonwealth docket PDF(s) text-checked.",
+      "detail": "New appellate dockets searched from 2026-12-01; 0 new Commonwealth docket PDF(s) text-checked.",
       "fetched": 5,
       "inspected": 5,
       "source": "UJS appellate case search",
@@ -87,7 +70,7 @@
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "Official published-opinion feed; 4 new Commonwealth opinion PDF(s) text-checked.",
+      "detail": "Official published-opinion feed; 0 new Commonwealth opinion PDF(s) text-checked.",
       "fetched": 50,
       "inspected": 50,
       "source": "Pennsylvania Courts opinion RSS",
@@ -112,8 +95,8 @@
     {
       "court": "Bucks County Court of Common Pleas",
       "detail": "Civil cases opened from 12/01/2026 through 12/04/2026.",
-      "fetched": 241,
-      "inspected": 102,
+      "fetched": 249,
+      "inspected": 8,
       "source": "PSI Web Viewer",
       "status": "ok"
     },
@@ -129,7 +112,7 @@
       "court": "Delaware County Court of Common Pleas",
       "detail": "Civil cases opened since 2026-12-01.",
       "fetched": 20,
-      "inspected": 17,
+      "inspected": 1,
       "source": "C-Track Public Access",
       "status": "ok"
     },

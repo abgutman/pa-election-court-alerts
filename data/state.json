@@ -4,7 +4,7 @@
     "Montgomery County Court of Common Pleas|PSI Web Viewer": "error|RuntimeError: viewer is gated by a CAPTCHA/Turnstile challenge",
     "U.S. District Court for the Middle District of Pennsylvania|Official CM/ECF RSS": "error|ParseError: no element found: line 1, column 0"
   },
-  "last_run": "2026-12-04T00:14:04.068439-05:00",
+  "last_run": "2026-12-04T09:04:32.231150-05:00",
   "seen": {
     "alerts": [
       "6c5117f8a55d172be2a2eeae5fab4c5792de3cdbae1168269683684a2f2a22f4",
@@ -1709,7 +1709,15 @@
       "bucks:2026-08445",
       "bucks:2026-08442",
       "bucks:2026-08439",
-      "bucks:2026-08438"
+      "bucks:2026-08438",
+      "bucks:2026-52773",
+      "bucks:2026-08503",
+      "bucks:2026-08502",
+      "bucks:2026-08501",
+      "bucks:2026-08499",
+      "bucks:2026-08500",
+      "bucks:2026-74684",
+      "bucks:2026-08504"
     ],
     "ca3": [
       "ca3:cl-case:75118189",
@@ -2109,7 +2117,8 @@
       "delaware:3d72562e7aa01ec968cdf61117363e9f7a65e34cd6bbb3a347e7d94b21cd8e9a",
       "delaware:2e01b61b44ee841ff7b84cfd7b4dc45fc0d3456f63cde4c717945dd671898324",
       "delaware:15f5e501fcf12a15b808fe277d8786eb8b653778f28ed401558f04c45ba7363e",
-      "delaware:495c2eaba154b58710c4df6b76b7d54388b6b7a042215093d9579acb1fdcd1e7"
+      "delaware:495c2eaba154b58710c4df6b76b7d54388b6b7a042215093d9579acb1fdcd1e7",
+      "delaware:074a456e171fa536ff53ca7dc38ddfb0a4375e9b7116c3ca8e4b41ffd2d708d4"
     ],
     "edpa": [
       "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664150&23",
@@ -26567,7 +26576,55 @@
       "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?651548&104",
       "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666401&6",
       "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659185&40",
-      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054&442"
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054&442",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648232&134",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648838&49",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648838&47",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663215&17",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?587301&165",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?617890&1822",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?587301&162",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?617890&1820",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?566669&219",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666471&13",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666022&48",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666022&45",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666022&41",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666342&11",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648825&51",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648825&49",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665761&69",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666478&11",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648825&47",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662844&66",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665759&71",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666477&11",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666477&9",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643707&47",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?629078&53",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?660748&59",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666478&9",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666478&7",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643151&120",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666472&11",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666472&9",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662288&23",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663698&18",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?636243&97",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656984&35",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662288&21",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665491&48",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663680&49",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662103&48",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666459&10",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659254&37",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659254&35",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?661626&45",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645879&143",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645879&140",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666293&10",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658940&28",
+      "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621327&275"
     ],
     "opinion": [
       "opinion:https://www.pacourts.us/assets/opinions/Supreme/out/62RST2026 - 106980247379586301.pdf",
@@ -30502,7 +30559,8 @@
       "ujs:Pennsylvania Commonwealth Court:1861 CD 2026",
       "ujs:Pennsylvania Commonwealth Court:1865 CD 2026",
       "ujs:Pennsylvania Commonwealth Court:1866 CD 2026",
-      "ujs:Pennsylvania Commonwealth Court:401 FR 2026"
+      "ujs:Pennsylvania Commonwealth Court:401 FR 2026",
+      "ujs:Pennsylvania Superior Court:3293 EDA 2026"
     ]
   },
   "tracked_commonwealth_dockets": {
