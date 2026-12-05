@@ -1,11 +1,19 @@
 {
-  "generated_at": "2026-12-04T17:06:19.291122-05:00",
+  "generated_at": "2026-12-04T22:35:47.320768-05:00",
   "items": [],
   "scheduled": true,
-  "since": "2026-12-01T16:59:19.577405-05:00",
+  "since": "2026-12-01T22:34:37.495490-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
+      "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
+      "fetched": 1919,
+      "inspected": 1919,
+      "source": "Official CM/ECF RSS",
+      "status": "ok"
+    },
+    {
+      "court": "U.S. District Court for the Middle District of Pennsylvania",
       "detail": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "fetched": 0,
       "inspected": 0,
@@ -13,42 +21,34 @@
       "status": "error"
     },
     {
-      "court": "U.S. District Court for the Middle District of Pennsylvania",
-      "detail": "ParseError: no element found: line 1, column 0",
-      "fetched": 0,
-      "inspected": 0,
-      "source": "Official CM/ECF RSS",
-      "status": "error"
-    },
-    {
       "court": "EDPA, MDPA, and Third Circuit",
-      "detail": "pamd query 6: ReadTimeout: HTTPSConnectionPool(host='www.courtlistener.com', port=443): Read timed out. (read timeout=45); ca3 query 1: ReadTimeout: HTTPSConnectionPool(host='www.courtlistener.com', port=443): Read timed out. (read timeout=45)",
-      "fetched": 13,
-      "inspected": 16,
+      "detail": "18 targeted search queries completed.",
+      "fetched": 14,
+      "inspected": 18,
       "source": "CourtListener RECAP search",
-      "status": "partial"
+      "status": "ok"
     },
     {
       "court": "Pennsylvania Supreme Court",
       "detail": "New appellate dockets searched from 2026-12-01; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 20,
-      "inspected": 20,
+      "fetched": 0,
+      "inspected": 0,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Superior Court",
       "detail": "New appellate dockets searched from 2026-12-01; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 135,
-      "inspected": 135,
+      "fetched": 0,
+      "inspected": 0,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "New appellate dockets searched from 2026-12-01; 10 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 15,
-      "inspected": 15,
+      "detail": "New appellate dockets searched from 2026-12-01; 0 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 0,
+      "inspected": 0,
       "source": "UJS appellate case search",
       "status": "ok"
     },
@@ -70,7 +70,7 @@
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "Official published-opinion feed; 7 new Commonwealth opinion PDF(s) text-checked.",
+      "detail": "Official published-opinion feed; 0 new Commonwealth opinion PDF(s) text-checked.",
       "fetched": 50,
       "inspected": 50,
       "source": "Pennsylvania Courts opinion RSS",
@@ -96,7 +96,7 @@
       "court": "Bucks County Court of Common Pleas",
       "detail": "Civil cases opened from 12/01/2026 through 12/04/2026.",
       "fetched": 292,
-      "inspected": 43,
+      "inspected": 0,
       "source": "PSI Web Viewer",
       "status": "ok"
     },
@@ -118,7 +118,7 @@
     },
     {
       "court": "Monroe County Court of Common Pleas",
-      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-12-01&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-04&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
+      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-12-01&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-05&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
       "fetched": 0,
       "inspected": 0,
       "source": "C-Track Public Access",
