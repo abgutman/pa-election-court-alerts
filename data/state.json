@@ -1,10 +1,11 @@
 {
   "health_errors": {
-    "Monroe County Court of Common Pleas|C-Track Public Access": "error|HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-12-03&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-07&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
+    "Monroe County Court of Common Pleas|C-Track Public Access": "error|HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-12-04&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-07&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
     "Montgomery County Court of Common Pleas|PSI Web Viewer": "error|RuntimeError: viewer is gated by a CAPTCHA/Turnstile challenge",
+    "U.S. District Court for the Eastern District of Pennsylvania|Official CM/ECF RSS": "error|ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "U.S. District Court for the Middle District of Pennsylvania|Official CM/ECF RSS": "error|ParseError: no element found: line 1, column 0"
   },
-  "last_run": "2026-12-06T20:07:07.350092-05:00",
+  "last_run": "2026-12-07T04:49:48.035123-05:00",
   "seen": {
     "alerts": [
       "6c5117f8a55d172be2a2eeae5fab4c5792de3cdbae1168269683684a2f2a22f4",
@@ -2206,7 +2207,24 @@
       "delaware:521b396b6b51b5625e251799de9f52dbc87da51f15b770965560e5c22402b708",
       "delaware:dbbcb99c8b645ffcd1c9ea15f28141eb68919f28553baa62e9341020bc108e7a",
       "delaware:46e0c74e399a1be641939bfb5b8cf74543b86d67ec74005c1e01e7e5a805549e",
-      "delaware:14e6ba9a2ce5d79d8efa5474d59e64af379bace1b0fcb9a564b43451a0377aa7"
+      "delaware:14e6ba9a2ce5d79d8efa5474d59e64af379bace1b0fcb9a564b43451a0377aa7",
+      "delaware:14ddd87ddfc3ea531d221935a2bfad8148e435bf797a1c1b15b4fa0aa71020d3",
+      "delaware:c6f987350b582751961035fa2b6f36aef13570acf3ca6cf88b33e5db4d813364",
+      "delaware:bcc6957dec91af48fba399170d425cee09bc160f1eb7b7beaae37c0e483187da",
+      "delaware:4946253001ba499c327a8e7bf290cc09f02ea8399f1de7e8e03949d87b358f1a",
+      "delaware:0586dbd8c4faba12fd6ba5e7c26107616cba2f2405c6f29e19400d42c8eaf475",
+      "delaware:7b404e9f5807b91b3f973a935c3bc9e07041ea58e2bb76ff324f4bac307232f5",
+      "delaware:9e211cc41ecbb9daaf950ed14a445435c8e7f7634243ea28cb7cb6b2ca024fc6",
+      "delaware:bb6bf0a3087463af083337fcacb3a5c33906799324df1a79bef7b0501c70dd5e",
+      "delaware:4ecb648cb8fa4ac024b867458faeff2038fea6968b4ae0b64322e69522e9ce4f",
+      "delaware:e943637ef959a0e35124a9069debf72e4a98798758e6817d6d36836d7e22e1d5",
+      "delaware:2f757a6a7513d0f7b53de2e9eed35959036fc22f2fc75ce53c4d67a5968f2d86",
+      "delaware:a0d9c04d40e23f62687704f56681677e3f4176792185be329fee6db87f21336a",
+      "delaware:271aa17501b08ee70b8a989179b98ad889686b26776a24be6cb1a8d22b66e4cf",
+      "delaware:f26bf00c0506bd72761a241caae288e88d5f48ef7004b2d27e8a18aab5eda788",
+      "delaware:9d1c40d976da944d474a0916c4e7bf94b3862d1aa062afae8b2af46c1f70b6b7",
+      "delaware:939a1a4ccb7276b22d888b7e1f71c0c6a2ed8cde7910c97ed6f8ffe7a46d6bd0",
+      "delaware:b82391b98f9d703dde7749c44429848466543f7dc6a73c0692e8585d351ac3b6"
     ],
     "edpa": [
       "edpa:https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664727&12",
