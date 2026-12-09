@@ -1,47 +1,14 @@
 {
-  "generated_at": "2026-12-08T15:54:23.864922-05:00",
-  "items": [
-    {
-      "case_number": "1829 CD 2026",
-      "court": "Pennsylvania Commonwealth Court",
-      "description": "The official Commonwealth Court docket sheet changed. Open the docket for the newest filing or order.",
-      "filed_at": "2026-12-08",
-      "fingerprint": "b0788c532728f39782604a38eea570e07db1a6dd01c62d0389f094a6e63b9a74",
-      "matched_terms": [
-        "tracked election-related Commonwealth Court docket"
-      ],
-      "precision": "date",
-      "priority": "high",
-      "source": "Commonwealth Court tracked docket",
-      "source_id": "commonwealth-docket:1829 CD 2026:23209995589eee1e68cfeb210937a7e4e9f5a355b9d5caa73eb15bb3f4562d0a",
-      "title": "Mahase, S. v. BPOA",
-      "url": "https://ujsportal.pacourts.us/Report/PacDocketSheet?docketNumber=1829 CD 2026&dnh=qVUGc6xeFUzpiPmlHct8jA%3D%3D"
-    },
-    {
-      "case_number": "2:26-cv-07759",
-      "court": "U.S. District Court for the Eastern District of Pennsylvania",
-      "description": "[Dismiss for Failure to State a Claim] ( 7 )",
-      "filed_at": "2026-12-08T10:49:16-05:00",
-      "fingerprint": "2ce0d8a2e64a75461018d381d5cc1cba91ec0bac3c4a110f37e497e690be3576",
-      "matched_terms": [
-        "Fitzpatrick"
-      ],
-      "precision": "time",
-      "priority": "standard",
-      "source": "EDPA official CM/ECF RSS",
-      "source_id": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663525&24",
-      "title": "2:26-cv-07759 TAGGART v. FITZPATRICK et al",
-      "url": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?663525"
-    }
-  ],
+  "generated_at": "2026-12-09T00:29:50.790439-05:00",
+  "items": [],
   "scheduled": true,
-  "since": "2026-12-05T15:51:56.886731-05:00",
+  "since": "2026-12-06T00:29:01.709363-05:00",
   "statuses": [
     {
       "court": "U.S. District Court for the Eastern District of Pennsylvania",
       "detail": "Official rolling feed; upstream normally retains roughly 24 hours of entries.",
-      "fetched": 1500,
-      "inspected": 1500,
+      "fetched": 1409,
+      "inspected": 1409,
       "source": "Official CM/ECF RSS",
       "status": "ok"
     },
@@ -56,14 +23,14 @@
     {
       "court": "EDPA, MDPA, and Third Circuit",
       "detail": "18 targeted search queries completed.",
-      "fetched": 0,
+      "fetched": 4,
       "inspected": 18,
       "source": "CourtListener RECAP search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Supreme Court",
-      "detail": "New appellate dockets searched from 2026-12-05; 0 new Commonwealth docket PDF(s) text-checked.",
+      "detail": "New appellate dockets searched from 2026-12-06; 0 new Commonwealth docket PDF(s) text-checked.",
       "fetched": 11,
       "inspected": 11,
       "source": "UJS appellate case search",
@@ -71,17 +38,17 @@
     },
     {
       "court": "Pennsylvania Superior Court",
-      "detail": "New appellate dockets searched from 2026-12-05; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 76,
-      "inspected": 76,
+      "detail": "New appellate dockets searched from 2026-12-06; 0 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 79,
+      "inspected": 79,
       "source": "UJS appellate case search",
       "status": "ok"
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "New appellate dockets searched from 2026-12-05; 0 new Commonwealth docket PDF(s) text-checked.",
-      "fetched": 3,
-      "inspected": 3,
+      "detail": "New appellate dockets searched from 2026-12-06; 0 new Commonwealth docket PDF(s) text-checked.",
+      "fetched": 2,
+      "inspected": 2,
       "source": "UJS appellate case search",
       "status": "ok"
     },
@@ -103,7 +70,7 @@
     },
     {
       "court": "Pennsylvania Commonwealth Court",
-      "detail": "Official published-opinion feed; 7 new Commonwealth opinion PDF(s) text-checked.",
+      "detail": "Official published-opinion feed; 0 new Commonwealth opinion PDF(s) text-checked.",
       "fetched": 50,
       "inspected": 50,
       "source": "Pennsylvania Courts opinion RSS",
@@ -127,9 +94,9 @@
     },
     {
       "court": "Bucks County Court of Common Pleas",
-      "detail": "Civil cases opened from 12/05/2026 through 12/08/2026.",
-      "fetched": 137,
-      "inspected": 98,
+      "detail": "Civil cases opened from 12/06/2026 through 12/09/2026.",
+      "fetched": 138,
+      "inspected": 1,
       "source": "PSI Web Viewer",
       "status": "ok"
     },
@@ -143,15 +110,15 @@
     },
     {
       "court": "Delaware County Court of Common Pleas",
-      "detail": "Civil cases opened since 2026-12-05.",
+      "detail": "Civil cases opened since 2026-12-06.",
       "fetched": 20,
-      "inspected": 0,
+      "inspected": 5,
       "source": "C-Track Public Access",
       "status": "ok"
     },
     {
       "court": "Monroe County Court of Common Pleas",
-      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-12-05&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-08&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
+      "detail": "HTTPError: 502 Server Error: Bad Gateway for url: https://public-prod.43rdjdpacivilcms.us/api/v1/cases/search?queryString=true&searchFields%5B0%5D.searchType=&searchFields%5B0%5D.operation=%3E%3D&searchFields%5B0%5D.values%5B0%5D=2026-12-06&searchFields%5B0%5D.indexFieldName=filedDate&searchFields%5B1%5D.searchType=&searchFields%5B1%5D.operation=%3C%3D&searchFields%5B1%5D.values%5B0%5D=2026-12-09&searchFields%5B1%5D.indexFieldName=filedDate&page=1&pageSize=100&sortField=filedDate&sortDirection=desc",
       "fetched": 0,
       "inspected": 0,
       "source": "C-Track Public Access",
